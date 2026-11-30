@@ -88,3 +88,9 @@ footer { max-width: 1500px; margin: 0 auto; padding: 0 20px 30px; font-size: 12p
 .pos.open { border-left-color: var(--indigo); } .pos.view { border-left-color: var(--blue); } .pos p { margin: 4px 0; } .pos:target { outline: 2px solid var(--blue); }
 @media (max-width: 1000px) { .cols, .parts { grid-template-columns: 1fr; } header.site .in { flex-wrap: wrap; } }
 @media print { header.site, .filters, .bar, footer, nav { display: none; } html, body { background: #fff; } main { padding: 0; max-width: none; } .rep .one, .ai { border-color: #bbb; } a { color: inherit; text-decoration: none; } }
+table.docs td.pm { width: 22px; padding-right: 0; }
+button.plus { width: 20px; height: 20px; padding: 0; line-height: 16px; font-size: 14px; letter-spacing: 0; border: 1px solid var(--slate); color: var(--slate-dark); background: #fff; }
+button.plus:hover, button.plus[aria-expanded="true"] { background: var(--slate); border-color: var(--slate); color: #fff; }
+tr.fsum > td { padding-top: 0; }
+.ai.fs { white-space: pre-wrap; max-width: 1000px; line-height: 20px; } .ai.fs .small { margin-top: 5px; }
+button.link.small { font-size: 12px; }
